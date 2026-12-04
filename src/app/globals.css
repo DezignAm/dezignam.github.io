@@ -1,26 +1,158 @@
 @import "tailwindcss";
 
+/* Dark mode follows a `.dark` class on <html> (set before paint by the
+   inline script in layout.tsx), so the toggle can override the OS setting. */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  /* Brand teal, built around the logo colour #004F4F (brand-800). */
+  --color-brand-50: #eef8f7;
+  --color-brand-100: #d5eeec;
+  --color-brand-200: #abddd9;
+  --color-brand-300: #79c6c0;
+  --color-brand-400: #47a9a2;
+  --color-brand-500: #2a8c86;
+  --color-brand-600: #1c706c;
+  --color-brand-700: #135a58;
+  --color-brand-800: #004f4f;
+  --color-brand-900: #003b3b;
+  --color-brand-950: #002424;
+
+  /* Warm accent, used sparingly for highlights and placeholders. */
+  --color-accent-400: #f7b955;
+  --color-accent-500: #f5a524;
+  --color-accent-600: #c97f0c;
+
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-montserrat), var(--font-inter), ui-sans-serif,
+    system-ui, sans-serif;
+}
+
+/* Semantic surface/text tokens, swapped for dark mode. */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --bg: #ffffff;
+  --bg-subtle: #f6f8f8;
+  --surface: #ffffff;
+  --border: #e3e8e8;
+  --text: #0f1a1a;
+  --text-muted: #4a5a59;
+  --link: var(--color-brand-700);
+  color-scheme: light;
+}
+
+.dark {
+  --bg: #071413;
+  --bg-subtle: #0b1c1b;
+  --surface: #0f2221;
+  --border: #1f3534;
+  --text: #e7efee;
+  --text-muted: #a3b5b3;
+  --link: var(--color-brand-300);
+  color-scheme: dark;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-bg: var(--bg);
+  --color-bg-subtle: var(--bg-subtle);
+  --color-surface: var(--surface);
+  --color-line: var(--border);
+  --color-fg: var(--text);
+  --color-fg-muted: var(--text-muted);
+  --color-link: var(--link);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+/* Visible, consistent keyboard focus everywhere (WCAG 2.4.7). */
+:focus-visible {
+  outline: 3px solid var(--color-brand-400);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Long-form content (blog posts, legal pages). */
+.prose-content {
+  line-height: 1.75;
+  color: var(--text);
+}
+.prose-content h2 {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin: 2.25rem 0 0.75rem;
+}
+.prose-content h3 {
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin: 1.75rem 0 0.5rem;
+}
+.prose-content p,
+.prose-content ul,
+.prose-content ol {
+  margin: 0 0 1.1rem;
+}
+.prose-content ul {
+  list-style: disc;
+  padding-left: 1.25rem;
+}
+.prose-content ol {
+  list-style: decimal;
+  padding-left: 1.25rem;
+}
+.prose-content li {
+  margin: 0.3rem 0;
+}
+.prose-content a {
+  color: var(--link);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.prose-content strong {
+  font-weight: 650;
+}
+.prose-content blockquote {
+  border-left: 3px solid var(--color-brand-400);
+  padding-left: 1rem;
+  color: var(--text-muted);
+  margin: 1.5rem 0;
+}
+.prose-content code {
+  font-size: 0.9em;
+  background: var(--bg-subtle);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 0.1rem 0.3rem;
+}
+
+/* [[Placeholder]] content: visibly marked until real content is supplied. */
+mark.ph {
+  background: color-mix(in srgb, var(--color-accent-400) 22%, transparent);
+  color: inherit;
+  border: 1px dashed var(--color-accent-600);
+  border-radius: 4px;
+  padding: 0 0.3em;
+  font-style: italic;
+}
+.dark mark.ph {
+  border-color: var(--color-accent-400);
 }

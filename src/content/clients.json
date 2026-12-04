@@ -1,0 +1,26 @@
+[
+  {
+    "name": "[[Client or partner name]]",
+    "relationship": "client",
+    "website": null,
+    "logo": null,
+    "logoPermissionConfirmed": false,
+    "description": "[[One sentence on the work DezignAm did with them]]"
+  },
+  {
+    "name": "[[Client or partner name]]",
+    "relationship": "partner",
+    "website": null,
+    "logo": null,
+    "logoPermissionConfirmed": false,
+    "description": "[[One sentence on the partnership]]"
+  },
+  {
+    "name": "[[Client or partner name]]",
+    "relationship": "client",
+    "website": null,
+    "logo": null,
+    "logoPermissionConfirmed": false,
+    "description": "[[One sentence on the work DezignAm did with them]]"
+  }
+]

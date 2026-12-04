@@ -1,0 +1,60 @@
+{
+  "name": "DezignAm",
+  "url": "https://dezignam.com",
+  "tagline": "Software that solves real problems.",
+  "metaDescription": "DezignAm is a Nigerian software development company building mobile apps, web applications and cloud systems that solve real problems for businesses and organisations.",
+  "about": "DezignAm is a software development company based in Nigeria. We turn real-world problems into dependable mobile apps, web applications and cloud systems for businesses and organisations. [[One sentence on what makes DezignAm different]]",
+  "founded": 2019,
+  "location": {
+    "city": "[[City]]",
+    "country": "Nigeria"
+  },
+  "email": "hello@dezignam.com",
+  "phone": "+234 806 626 1224",
+  "phoneE164": "+2348066261224",
+  "whatsapp": "https://wa.me/2348066261224",
+  "socials": [
+    { "name": "LinkedIn", "url": "[[https://www.linkedin.com/company/dezignam]]" },
+    { "name": "X", "url": "[[https://x.com/dezignam]]" },
+    { "name": "Instagram", "url": "[[https://www.instagram.com/dezignam]]" },
+    { "name": "GitHub", "url": "[[https://github.com/dezignam]]" },
+    { "name": "YouTube", "url": "[[https://www.youtube.com/@dezignam]]" }
+  ],
+  "stats": [
+    { "label": "Building software since", "value": "2019" },
+    { "label": "Projects delivered", "value": "[[Number]]" },
+    { "label": "Clients served", "value": "[[Number]]" },
+    { "label": "People using our software", "value": "[[Number]]" }
+  ],
+  "mission": "To help organisations solve real problems with software that is simple to use, dependable, and built to last.",
+  "vision": "[[Vision statement, e.g. where DezignAm wants to be in 5–10 years]]",
+  "story": "DezignAm was founded in Nigeria in 2019. [[The founding story: who started it, why, and the first problems you solved]]",
+  "values": [
+    {
+      "title": "Problems first",
+      "text": "We start with the problem and the people who have it, not with a technology we want to use."
+    },
+    {
+      "title": "Clear over clever",
+      "text": "Plain language, simple interfaces and readable code. Clarity is what makes software last."
+    },
+    {
+      "title": "Built to be relied on",
+      "text": "We test on the devices and networks people actually use, and we stay around after launch."
+    },
+    {
+      "title": "Honest partnership",
+      "text": "Straight answers on scope, cost and trade-offs, so decisions are made with the full picture."
+    }
+  ],
+  "careers": {
+    "email": "hello@dezignam.com",
+    "subject": "Job application: DezignAm",
+    "culture": "[[A few sentences on how the team works: remote or on-site, working hours, how decisions are made]]",
+    "benefits": [
+      "[[Benefit 1, e.g. flexible hours]]",
+      "[[Benefit 2, e.g. learning budget]]",
+      "[[Benefit 3, e.g. equipment provided]]"
+    ]
+  }
+}

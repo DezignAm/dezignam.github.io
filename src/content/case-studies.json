@@ -1,0 +1,27 @@
+[
+  {
+    "slug": "life-in-the-spirit-seminar-app",
+    "title": "Turning a printed devotional booklet into a daily companion app",
+    "client": "[[Client name: the organisation the app was built for]]",
+    "productSlug": "life-in-the-spirit-seminar",
+    "summary": "A 56-day devotional programme moved from paper to Android, iOS and web, with reminders, read-aloud and offline reading.",
+    "problem": "The seminar programme lived in a printed booklet. Participants had to keep track of eight seminars and 56 daily readings on their own, and there was no way to remind them, carry the readings everywhere, or make the text accessible to people who prefer listening.",
+    "approach": [
+      "Built one Flutter app for Android, iOS and the web, with the full programme stored on the device so readings open instantly and work offline.",
+      "Added a schedule that starts on the participant's chosen date, with today's reading on the home screen and progress tracking across all eight seminars.",
+      "Scheduled daily local notifications titled with each day's reading, and a read-aloud mode that highlights the sentence being spoken.",
+      "Designed comfortable long-form reading in light and dark themes with adjustable text size, then tested and tuned performance on budget Android phones.",
+      "Added an optional giving page that opens a secure payment page inside the app, with offline handling and nothing locked behind giving."
+    ],
+    "results": [
+      "[[Measurable result, e.g. number of downloads or active readers]]",
+      "[[Measurable result, e.g. completion rate of the 56-day plan]]"
+    ],
+    "tech": ["Flutter", "Dart", "Hive", "Local notifications", "Text-to-speech", "Flutterwave"],
+    "testimonial": {
+      "quote": "[[Testimonial from the client (get their written permission to publish it)]]",
+      "name": "[[Name]]",
+      "title": "[[Title, Organisation]]"
+    }
+  }
+]

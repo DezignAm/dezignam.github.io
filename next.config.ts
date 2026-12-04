@@ -1,9 +1,21 @@
 import type { NextConfig } from "next";
 
+// A content site exported as static files (GitHub Pages). Every page is
+// pre-rendered at build time. NEXT_PUBLIC_BASE_PATH is the sub-path the site is
+// served from, e.g. "/dezignam" for https://<user>.github.io/dezignam/; leave
+// it empty on a custom domain.
+const basePath = process.env.NEXT_PUBLIC_BASE_PATH || "";
+
 const nextConfig: NextConfig = {
-  /* config options here */
-  cacheComponents: true,
-  partialPrefetching: true,
+  output: "export",
+  basePath,
+  trailingSlash: true,
+  images: {
+    // No image optimisation server on static hosting: a loader that only
+    // adds the base path to local images.
+    loader: "custom",
+    loaderFile: "./src/lib/image-loader.ts",
+  },
   turbopack: {
     rules: {
       "*.css": {

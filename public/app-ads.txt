@@ -1,0 +1,4 @@
+# app-ads.txt for dezignam.com, served at https://dezignam.com/app-ads.txt
+# Add the line(s) from your AdMob account (Apps > View all apps > app-ads.txt), e.g.:
+# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
+# [[Replace this comment with DezignAm's AdMob app-ads.txt line before using AdMob]]

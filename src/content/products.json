@@ -1,0 +1,278 @@
+[
+  {
+    "slug": "life-in-the-spirit-seminar",
+    "name": "Life in the Spirit Seminar",
+    "categories": [
+      "Mobile app",
+      "Faith & lifestyle"
+    ],
+    "platforms": [
+      "Android",
+      "iOS",
+      "Web"
+    ],
+    "status": "Coming soon",
+    "short": "A guided 8-seminar, 56-day devotional journey with daily readings, reminders and read-aloud.",
+    "long": [
+      "Life in the Spirit Seminar brings a printed devotional booklet to the phone. Each of the eight seminars opens with an introduction and seven days of reflections and scripture for prayer, arranged as a 56-day reading plan that starts on the day you choose.",
+      "The app is built for daily use on everyday phones: readings are stored on the device so they open instantly and work without a connection, a reminder arrives at the time you pick with that day's reading, and any passage can be read aloud with the current sentence highlighted. Progress, bookmarks and personal notes stay on your phone, and there is no account to create."
+    ],
+    "features": [
+      {
+        "title": "56-day reading plan",
+        "text": "Eight seminars of seven days each, scheduled from your start date, with today's reading always one tap away."
+      },
+      {
+        "title": "Read-aloud",
+        "text": "Listen to any introduction or reflection, with the sentence being read highlighted on screen."
+      },
+      {
+        "title": "Daily reminders",
+        "text": "A notification at the time you choose, titled with that day's reading."
+      },
+      {
+        "title": "Bookmarks and notes",
+        "text": "Save readings that speak to you and write personal reflections alongside each day."
+      },
+      {
+        "title": "Comfortable reading",
+        "text": "Light and dark themes and adjustable text size, designed for long reading sessions."
+      },
+      {
+        "title": "Works offline",
+        "text": "All readings are on the device, so the plan keeps working without data or Wi-Fi."
+      }
+    ],
+    "links": {
+      "googlePlay": null,
+      "appStore": null,
+      "web": null
+    },
+    "screenshots": [
+      {
+        "src": "/products/life-in-the-spirit-seminar/home.png",
+        "alt": "Home screen showing the reading plan progress and the next reading"
+      },
+      {
+        "src": "/products/life-in-the-spirit-seminar/seminar.png",
+        "alt": "A seminar page with its illustration, introduction and list of daily readings"
+      },
+      {
+        "src": "/products/life-in-the-spirit-seminar/day-dark.png",
+        "alt": "A day's reflection and scripture in dark mode"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Is the app free?",
+        "a": "Yes. Every reading and feature is free. Giving is voluntary and nothing in the app is locked behind it."
+      },
+      {
+        "q": "Do I need an internet connection?",
+        "a": "No, the readings are stored on your phone. A connection is only needed if you choose to give through the in-app giving page."
+      },
+      {
+        "q": "Do I need to create an account?",
+        "a": "No. Your progress, bookmarks and notes are saved on your device and are not sent to us."
+      },
+      {
+        "q": "Can I change the reminder time or turn reminders off?",
+        "a": "Yes. Reminders can be switched on or off and set to any time in the app's Settings."
+      }
+    ],
+    "privacyPolicySlug": "life-in-the-spirit-seminar",
+    "applicationCategory": "LifestyleApplication",
+    "free": true
+  },
+  {
+    "slug": "library-management-system",
+    "name": "Library Management System",
+    "categories": [
+      "Web application",
+      "Education & libraries"
+    ],
+    "platforms": [
+      "Web"
+    ],
+    "status": "Beta",
+    "short": "A complete, customisable system for running an institutional library, from cataloguing and circulation to fines, clearance and reports.",
+    "audience": "Universities, polytechnics, colleges, research institutes, schools, government agencies and organisations with their own library.",
+    "long": [
+      "Our Library Management System covers the whole life of a library collection in one place: cataloguing books, theses and journals; registering members and printing their cards; lending and returns at the desk; holds, overdue reminders and fines; library clearance; stocktake; and the reports management asks for. Patrons get a public online catalogue where they can search, renew loans, place holds and pay fines.",
+      "Every institution runs its library differently, so the system is built to be configured rather than rewritten. Member categories, loan and fine rules, roles and permissions, branches, opening hours and holidays, number formats, label and card layouts, approval steps and notification messages are all set by your library's administrators. Where you need more, such as your branding, your payment gateway, or links to your student and staff records, we tailor and integrate it for you."
+    ],
+    "features": [
+      {
+        "title": "Cataloguing and serials",
+        "text": "ISBN look-up fills in book details, with forms for theses, reports and other grey literature, DDC/LCC classification, MARC21 export, barcode and spine labels, and journal check-in with missing-issue alerts."
+      },
+      {
+        "title": "Fast circulation desk",
+        "text": "Scan a card and books with a USB scanner or a phone camera. Due dates skip closures and holidays, and the desk keeps working through network outages, syncing when the connection returns."
+      },
+      {
+        "title": "Members and cards",
+        "text": "Member categories with their own limits, photo library cards, bulk import of a whole intake from Excel, and automatic expiry."
+      },
+      {
+        "title": "Holds, fines and payments",
+        "text": "Hold queues, configurable fine rules, email and SMS reminders, online payment with Remita plus manual receipts, and approval steps for waivers."
+      },
+      {
+        "title": "Clearance certificates",
+        "text": "Checks for unreturned books and unpaid fines, then issues a certificate with a QR code anyone can verify, individually or for a whole graduating class."
+      },
+      {
+        "title": "Online catalogue and self-service",
+        "text": "Patrons search the catalogue, see availability, renew loans, place holds and pay fines online, in pages that meet WCAG 2.1 AA accessibility."
+      }
+    ],
+    "customisation": [
+      "Member categories, loan limits, loan periods and fine rules",
+      "Roles and permissions, including your own custom roles",
+      "Branches, shelf locations, opening hours and holiday calendars",
+      "Accession number formats, and label and library card layouts",
+      "Approval steps for write-offs, condemnations and fine waivers",
+      "Email and SMS notification templates",
+      "Your institution's name, logo and colours",
+      "Integration with your payment gateway and student or staff records"
+    ],
+    "highlights": [
+      "Stocktake with several staff scanning shelves at once, plus missing and misplaced reports",
+      "Dashboard and reports: circulation, popular titles, overdues, fines and acquisitions, exportable to CSV and PDF",
+      "Tamper-evident audit log of every change",
+      "Data migration from spreadsheets or a previous system, with preview, error reports and undo"
+    ],
+    "cover": {
+      "src": "/products/library-management-system/cover.svg",
+      "alt": "Illustration of a library management system"
+    },
+    "cta": {
+      "label": "Request a demo",
+      "href": "/contact?service=Custom%20software%20development"
+    },
+    "links": {
+      "googlePlay": null,
+      "appStore": null,
+      "web": null
+    },
+    "screenshots": [],
+    "faqs": [
+      {
+        "q": "Can it be adapted to how our library works?",
+        "a": "Yes. Most policies are settings your administrators control: member categories, loan and fine rules, roles, branches, calendars, numbering, labels, approvals and messages. For anything beyond that, we customise the system for you."
+      },
+      {
+        "q": "Can we bring in our existing records?",
+        "a": "Yes. Catalogue records, copies, members, open loans and outstanding fines can be imported from spreadsheets or exports of your current system, with a preview, error report and undo before anything is final."
+      },
+      {
+        "q": "Where is it hosted?",
+        "a": "On your institution's own servers or on cloud hosting of your choice. It runs on standard, widely supported open-source technology."
+      },
+      {
+        "q": "What equipment do we need?",
+        "a": "Computers with a web browser and, ideally, USB barcode scanners at the desk. Phones and tablets can scan with their camera, and labels and cards print on ordinary printers."
+      },
+      {
+        "q": "Who owns the library's data?",
+        "a": "Your institution does. The system supports data-protection duties with minimal personal data, a configurable privacy notice, member data export and anonymisation."
+      }
+    ],
+    "privacyPolicySlug": null,
+    "applicationCategory": "BusinessApplication",
+    "customisationTitle": "Configured for your institution",
+    "customisationIntro": "Your administrators set the library's own policies in the system. Where you need more, we tailor it for you."
+  },
+  {
+    "slug": "image-renamer",
+    "name": "Image Renamer",
+    "categories": [
+      "Desktop app",
+      "Government & land administration"
+    ],
+    "platforms": [
+      "Windows"
+    ],
+    "status": "Live",
+    "short": "Reads scanned land documents, finds each file number and document type, then renames and files them automatically.",
+    "audience": "AGIS (Abuja Geographic Information Systems) and the FCTA Department of Land Administration. Adaptable to other land registries and records offices.",
+    "long": [
+      "Land records arrive as large batches of scanned documents spread across many folders, often with inconsistent file names. Finding a title meant opening files one by one, and reading file numbers by eye led to misfiling. We built Image Renamer for AGIS to automate this step of land documentation, making it faster and more reliable.",
+      "Staff choose a folder and the app works through every scanned image and PDF in it, including subfolders. It reads the file number at the top of each document, recognises whether it is a Certificate of Occupancy, Right of Occupancy, bill, land-grant document or ground-rent demand, and saves it under a consistent name such as AD_60231_COFO, sorted into a folder for its document type. Anything it cannot read with confidence is left in place and reported, so nothing is misfiled."
+    ],
+    "features": [
+      {
+        "title": "Reads scanned documents",
+        "text": "Optical character recognition (OCR) on JPG, PNG and PDF scans, tolerant of the different ways file numbers are printed, such as FILE NO., NFN or New File Number."
+      },
+      {
+        "title": "Recognises document types",
+        "text": "Certificates of Occupancy, Rights of Occupancy, Right of Occupancy bills, land-grant (TDP) documents and ground-rent demands."
+      },
+      {
+        "title": "Consistent names and folders",
+        "text": "Every document is renamed to its file number and type, and sorted into a folder for that type, ready to search and retrieve."
+      },
+      {
+        "title": "Whole folders in one run",
+        "text": "Processes a folder and all its subfolders at once, with a progress bar and a running log of each file."
+      },
+      {
+        "title": "Never guesses",
+        "text": "Files it cannot read, or whose type it cannot confirm, are skipped and listed for a person to check, instead of being misnamed."
+      },
+      {
+        "title": "Works offline",
+        "text": "The OCR engine is included, so documents never leave the computer. It installs as a single Windows app with no extra software needed."
+      }
+    ],
+    "customisationTitle": "Adaptable to other records offices",
+    "customisationIntro": "Image Renamer is set up for AGIS's documents and file numbers. We can adapt it for other land registries and organisations with large scanned archives.",
+    "customisation": [
+      "The document types it recognises and their short codes",
+      "File-number formats and labels",
+      "File naming patterns and output folder structure",
+      "Your organisation's name and branding"
+    ],
+    "highlights": [
+      "A log of every file processed, renamed or skipped",
+      "Self-contained Windows installer",
+      "Licence-protected installation"
+    ],
+    "cover": {
+      "src": "/products/image-renamer/cover.svg",
+      "alt": "Illustration of scanned land documents being read, renamed and sorted into folders by document type"
+    },
+    "cta": {
+      "label": "Discuss a similar project",
+      "href": "/contact?service=Custom%20software%20development"
+    },
+    "links": {
+      "googlePlay": null,
+      "appStore": null,
+      "web": null
+    },
+    "screenshots": [],
+    "faqs": [
+      {
+        "q": "Which documents does it recognise?",
+        "a": "Certificates of Occupancy (COFO), Rights of Occupancy (ROFO), Right of Occupancy bills, land-grant (TDP) documents and ground-rent demands. More types can be added."
+      },
+      {
+        "q": "What happens if a file can't be read?",
+        "a": "It is left where it is and listed in the log, so a member of staff can check it. The app never renames a document it is unsure about."
+      },
+      {
+        "q": "Does it need an internet connection?",
+        "a": "No. Text recognition runs on the computer itself, so scanned documents stay on your own machines."
+      },
+      {
+        "q": "Can it be adapted for our organisation?",
+        "a": "Yes. The document types, file-number formats and naming rules can be adapted for other land registries and records offices. Tell us about your documents and we'll advise."
+      }
+    ],
+    "privacyPolicySlug": null,
+    "applicationCategory": "BusinessApplication"
+  }
+]

@@ -1,0 +1,136 @@
+[
+  {
+    "slug": "custom-software-development",
+    "title": "Custom software development",
+    "icon": "code",
+    "summary": "Software shaped around how your organisation actually works, not the other way round.",
+    "description": "When off-the-shelf tools force workarounds, custom software removes them. We map your process, find where time and money are lost, and build the system that fits, from internal tools and dashboards to complete platforms.",
+    "included": [
+      "Requirements workshops with the people who will use the software",
+      "Architecture and technology recommendations with trade-offs explained",
+      "Iterative delivery with working software at each milestone",
+      "Automated tests and code review on every change",
+      "Handover documentation and training"
+    ],
+    "deliverables": [
+      "Working, deployed software",
+      "Source code in your repository",
+      "Technical and user documentation"
+    ]
+  },
+  {
+    "slug": "mobile-app-development",
+    "title": "Mobile app development",
+    "icon": "phone",
+    "summary": "Android and iOS apps built natively or cross-platform, whichever best fits your users, budget and system.",
+    "description": "We build mobile apps either natively (Kotlin for Android and Swift for iOS) or as hybrid, cross-platform apps with Flutter, where one codebase serves both platforms. The choice is made for each project, based on what is best for you and the system: the device features and performance it needs, how it connects to your existing software, your timeline and budget, and who will maintain it. Whichever approach we recommend, we explain why, design for real conditions such as budget devices, slow networks and offline use, and take apps all the way through store submission.",
+    "included": [
+      "A recommendation on native or hybrid (cross-platform), with the trade-offs explained",
+      "Native Android (Kotlin) and iOS (Swift) apps, or hybrid apps from a single Flutter codebase",
+      "Offline-first data, notifications and device integrations",
+      "Testing on low-end and current devices",
+      "Google Play and App Store submission and review support",
+      "Release builds, signing and update pipeline"
+    ],
+    "deliverables": [
+      "Published Android and iOS apps",
+      "Store listings and privacy policy",
+      "Source code and release instructions"
+    ]
+  },
+  {
+    "slug": "web-application-development",
+    "title": "Web application development",
+    "icon": "browser",
+    "summary": "Fast, accessible web applications and websites that work on every screen size.",
+    "description": "From customer portals to internal dashboards and marketing sites, we build web applications that load quickly, meet accessibility standards and are straightforward to maintain.",
+    "included": [
+      "Responsive interfaces for mobile, tablet and desktop",
+      "Accessibility to WCAG 2.1 AA",
+      "Performance and SEO built in from the start",
+      "Authentication, payments and third-party integrations",
+      "Hosting setup and deployment automation"
+    ],
+    "deliverables": [
+      "Live web application",
+      "Admin or content editing tools where needed",
+      "Source code and deployment documentation"
+    ]
+  },
+  {
+    "slug": "backend-and-cloud-engineering",
+    "title": "Backend & cloud engineering",
+    "icon": "cloud",
+    "summary": "APIs, data and infrastructure that stay reliable as usage grows.",
+    "description": "We design the services behind your apps: well-documented APIs, sound data models and cloud infrastructure sized for today with a clear path to scale.",
+    "included": [
+      "REST and real-time API design and implementation",
+      "Database design, migrations and backups",
+      "Cloud infrastructure, monitoring and alerting",
+      "Security reviews and access control",
+      "Scaling and cost optimisation"
+    ],
+    "deliverables": [
+      "Documented APIs",
+      "Infrastructure as code",
+      "Monitoring dashboards and runbooks"
+    ]
+  },
+  {
+    "slug": "ui-ux-design",
+    "title": "UI/UX design",
+    "icon": "pen",
+    "summary": "Interfaces people understand at a glance, designed with and for your users.",
+    "description": "Good design makes software feel obvious. We research how people work, prototype quickly, test with real users and deliver a design system your developers can build from.",
+    "included": [
+      "User research and journey mapping",
+      "Wireframes and interactive prototypes",
+      "Visual design and brand application",
+      "Usability testing and iteration",
+      "Design system and component library"
+    ],
+    "deliverables": [
+      "Clickable prototype",
+      "Design files and design system",
+      "Usability findings and recommendations"
+    ]
+  },
+  {
+    "slug": "technical-consulting",
+    "title": "Technical consulting & product strategy",
+    "icon": "compass",
+    "summary": "An experienced second opinion before you commit time and budget.",
+    "description": "Whether you are planning a new product or rescuing an existing one, we help you decide what to build, how to build it and what to leave out, with a plan you can act on.",
+    "included": [
+      "Product discovery and scoping",
+      "Technology and vendor assessment",
+      "Code and architecture audits",
+      "Roadmaps and delivery estimates",
+      "Support for hiring and team setup"
+    ],
+    "deliverables": [
+      "Written recommendations",
+      "Prioritised roadmap",
+      "Estimate and delivery plan"
+    ]
+  },
+  {
+    "slug": "maintenance-and-support",
+    "title": "Maintenance & support",
+    "icon": "shield",
+    "summary": "Keep your software secure, up to date and running smoothly after launch.",
+    "description": "Software needs care after release: operating system updates, security patches, store policy changes and new feature requests. We look after it so your team can focus on its work.",
+    "included": [
+      "Bug fixes and security updates",
+      "OS, framework and dependency upgrades",
+      "Uptime and crash monitoring",
+      "Store policy and compliance updates",
+      "Small enhancements on a monthly plan"
+    ],
+    "deliverables": [
+      "Agreed response times",
+      "Monthly status report",
+      "Up-to-date, supported software"
+    ]
+  }
+]
