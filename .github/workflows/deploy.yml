@@ -25,7 +25,9 @@ jobs:
           cache: npm
       - id: pages
         uses: actions/configure-pages@v5
-      - run: npm ci
+      # npm install, not npm ci: the lockfile is written on macOS and npm ci
+      # rejects its optional Linux-only WebAssembly packages.
+      - run: npm install --no-audit --no-fund
       - run: npm run build
         env:
           # base_path is "/<repo>" for a project site, "" for a custom domain.
