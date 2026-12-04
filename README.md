@@ -147,13 +147,14 @@ variables → Actions → Variables).
 | Variable | Workflow variable | Purpose |
 |---|---|---|
 | `NEXT_PUBLIC_SITE_URL` | `SITE_URL` | Base URL for canonical links, sitemap and structured data (defaults to the GitHub Pages URL) |
-| `NEXT_PUBLIC_BASE_PATH` | set automatically | Sub-path the site is served from (`/dezignam` on `<user>.github.io`, empty on a custom domain) |
+| `NEXT_PUBLIC_BASE_PATH` | set automatically | Sub-path the site is served from: empty for the live site at <https://dezignam.github.io> and on a custom domain, `/<repo>` for a project site |
 | `NEXT_PUBLIC_FORM_ENDPOINT` | `FORM_ENDPOINT` | Contact form endpoint that accepts a JSON POST, e.g. [Formspree](https://formspree.io). Without it the form opens the visitor's email app with the message filled in |
 | `NEXT_PUBLIC_PLAUSIBLE_DOMAIN` | `PLAUSIBLE_DOMAIN` | Enables cookieless Plausible analytics |
 
 ## Deployment (GitHub Pages)
 
-Every push to `main` builds the site and publishes the `out/` folder through
+The site is live at <https://dezignam.github.io>, from the
+`DezignAm/dezignam.github.io` repository. Every push to `main` builds the site and publishes the `out/` folder through
 `.github/workflows/deploy.yml`. Repository **Settings → Pages → Source** must be
 **GitHub Actions**.
 
