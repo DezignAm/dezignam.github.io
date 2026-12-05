@@ -5,46 +5,46 @@ updated: 5 December 2026
 reviewed: true
 ---
 
-Life in the Spirit Seminar ("the app") is published by DezignAm. This policy
-explains what the app does with your information. In short: **the app does not
+Life in the Spirit Seminar is published by DezignAm. This policy explains what
+Life in the Spirit Seminar does with your information. In short: **it does not
 collect, store on our servers, or share any personal information.**
 
 ## Information stored on your device
 
-The app saves the following only on your own phone or tablet, so it can work
+Life in the Spirit Seminar saves the following only on your own phone or tablet, so it can work
 offline and remember where you are:
 
 - your seminar start date and which days you have marked complete
 - your bookmarks
 - your settings (theme, text size, reminder on/off and time)
 
-This information never leaves your device. Deleting the app deletes it.
+This information never leaves your device. Uninstalling Life in the Spirit Seminar deletes it.
 
 ## Reminders
 
-If you turn on daily reminders, the app schedules notifications on your device.
+If you turn on daily reminders, notifications are scheduled on your device.
 No reminder data is sent to us or to anyone else.
 
 ## Read-aloud
 
 Read-aloud uses your device's built-in text-to-speech voice. The text is spoken
-on your device; the app does not send it anywhere.
+on your device and is not sent anywhere.
 
 ## Giving
 
 The "Support this app" page opens a payment page run by Flutterwave in your web
 browser. Anything you enter there (such as card details, name or email) goes
-directly to Flutterwave, not to the app, and is covered by
+directly to Flutterwave, not to us, and is covered by
 [Flutterwave's privacy policy](https://flutterwave.com/us/privacy-policy).
-Before opening that page, the app checks that your device can reach
+Before that page opens, Life in the Spirit Seminar checks that your device can reach
 Flutterwave's server; this check sends no personal information.
 
 ## Sharing
 
-When you share a reading, the app hands the text to your device's share menu.
-Where it goes next is up to you and the app you choose.
+When you share a reading, the text is handed to your device's share menu.
+Where it goes next is up to you.
 
-## What the app does not do
+## What Life in the Spirit Seminar does not do
 
 - no accounts or sign-in
 - no analytics, tracking or advertising
@@ -53,7 +53,7 @@ Where it goes next is up to you and the app you choose.
 
 ## Children
 
-The app does not knowingly collect information from anyone, including
+Life in the Spirit Seminar does not knowingly collect information from anyone, including
 children under 13.
 
 ## Changes
