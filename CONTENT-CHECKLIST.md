@@ -82,8 +82,8 @@ site with a dashed amber outline. Run `npm run check:content` for the live list
 - [ ] Service providers actually used (hosting, email, spam protection, analytics)
 - [ ] Data retention period
 - [ ] Governing law / jurisdiction
-- [ ] App privacy policy: publisher name, payment provider, and confirm "no ads or
-      analytics" before each release
+- [ ] Before each app release, re-check its privacy policy still matches what the
+      app does (Life in the Spirit Seminar: no ads or analytics, Flutterwave for giving)
 - [ ] Have all legal pages reviewed (ideally by a legal adviser), then add
       `reviewed: true` to each file's front matter to remove the "Template, not
       yet reviewed" notice
