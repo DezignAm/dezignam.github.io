@@ -192,7 +192,7 @@ export const getPost = (slug: string) => getPosts().find((p) => p.slug === slug)
 
 // ---------------------------------------------------------------- legal ----
 
-export type LegalDoc = { title: string; description: string; updated: string; html: string };
+export type LegalDoc = { title: string; description: string; updated: string; reviewed: boolean; html: string };
 
 const LEGAL_DIR = path.join(process.cwd(), "src", "content", "legal");
 
@@ -205,6 +205,8 @@ export function getLegal(name: string): LegalDoc | undefined {
     title: String(data.title ?? ""),
     description: String(data.description ?? ""),
     updated: String(data.updated ?? ""),
+    // Final, reviewed documents set `reviewed: true` to drop the template notice.
+    reviewed: data.reviewed === true,
     html: renderMarkdown(body),
   };
 }

@@ -84,8 +84,10 @@ site with a dashed amber outline. Run `npm run check:content` for the live list
 - [ ] Governing law / jurisdiction
 - [ ] App privacy policy: publisher name, payment provider, and confirm "no ads or
       analytics" before each release
-- [ ] Have all legal pages reviewed (ideally by a legal adviser), then remove the
-      "Template — not yet reviewed" notice in `src/components/legal-page.tsx`
+- [ ] Have all legal pages reviewed (ideally by a legal adviser), then add
+      `reviewed: true` to each file's front matter to remove the "Template, not
+      yet reviewed" notice
+- [x] Life in the Spirit Seminar app privacy policy (final, published 5 December 2026)
 
 ## 8. Proposed copy to review (not placeholders, but written for you)
 
