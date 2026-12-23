@@ -43,3 +43,4 @@ We will post any changes on this page and update the date above.
 ## App privacy policies
 
 - [Life in the Spirit Seminar](/legal/privacy/life-in-the-spirit-seminar)
+- [Go On](/legal/privacy/go-on)

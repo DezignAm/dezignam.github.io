@@ -88,6 +88,7 @@ site with a dashed amber outline. Run `npm run check:content` for the live list
       `reviewed: true` to each file's front matter to remove the "Template, not
       yet reviewed" notice
 - [x] Life in the Spirit Seminar app privacy policy (final, published 5 December 2026)
+- [x] Go On app privacy policy (published 23 December 2026)
 
 ## 8. Proposed copy to review (not placeholders, but written for you)
 

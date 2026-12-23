@@ -274,5 +274,83 @@
     ],
     "privacyPolicySlug": null,
     "applicationCategory": "BusinessApplication"
+  },
+  {
+    "slug": "go-on",
+    "name": "Go On",
+    "categories": [
+      "Mobile app",
+      "Social"
+    ],
+    "platforms": [
+      "Android"
+    ],
+    "status": "Coming soon",
+    "short": "Conversation cards for getting to know someone, from a first hello to a real heart-to-heart.",
+    "long": [
+      "Go On helps two people, or a whole group, get past small talk. Choose how well you know each other, pick a deck, and take turns with the cards. Each one opens with a question or a choice, and has a follow-up on the back to keep the conversation going.",
+      "There are 730 cards in 15 decks, from light openers for people who have just met to deeper questions for couples and close friends. Everything is stored on the phone, so the app works without a connection, and there is no account to create."
+    ],
+    "features": [
+      {
+        "title": "Decks for how close you are",
+        "text": "Choose Just met, Getting there or Close, then a light, curious or deep deck."
+      },
+      {
+        "title": "A follow-up on every card",
+        "text": "Tap a card to flip it and find a second question that takes the conversation further."
+      },
+      {
+        "title": "Turn it to face them",
+        "text": "Rotate the card so the person across the table can read it."
+      },
+      {
+        "title": "Save and share",
+        "text": "Keep the questions you like, or send one to a friend."
+      },
+      {
+        "title": "11 languages",
+        "text": "English, Chinese, Hindi, Spanish, Arabic, French, Bengali, Portuguese, Russian, Urdu and Indonesian."
+      },
+      {
+        "title": "Works offline",
+        "text": "Every card is on the phone, so it works anywhere without data or Wi-Fi."
+      }
+    ],
+    "links": {
+      "googlePlay": null,
+      "appStore": null,
+      "web": null
+    },
+    "screenshots": [
+      {
+        "src": "/products/go-on/decks.png",
+        "alt": "Deck screen asking how well you know the other person, with four decks for people who have just met"
+      },
+      {
+        "src": "/products/go-on/card.png",
+        "alt": "A card asking: When have you been so happy you wanted time to stop?"
+      },
+      {
+        "src": "/products/go-on/turned.png",
+        "alt": "The same card turned upside down to face the person opposite"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Do I need an internet connection?",
+        "a": "No. All the cards are stored on your phone."
+      },
+      {
+        "q": "Do I need to create an account?",
+        "a": "No. Your saved cards and progress stay on your phone and are not sent to us."
+      },
+      {
+        "q": "Does the other person need the app?",
+        "a": "No. One phone is enough for two people or a group."
+      }
+    ],
+    "privacyPolicySlug": "go-on",
+    "applicationCategory": "LifestyleApplication"
   }
 ]
