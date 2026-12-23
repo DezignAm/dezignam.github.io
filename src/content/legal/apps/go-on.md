@@ -16,7 +16,7 @@ Go On saves the following on your phone, so it can remember where you left off:
 - the cards you have saved
 - the cards you have already used
 - how well you said you know the other person
-- your settings (language and whether the screen stays on)
+- your settings (language, light or dark theme, and whether the screen stays on)
 - whether you have seen the guide
 
 Go On never asks for your name or anyone else's, and it does not record your
