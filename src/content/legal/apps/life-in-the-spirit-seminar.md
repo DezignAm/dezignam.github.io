@@ -1,7 +1,7 @@
 ---
 title: Privacy Policy — Life in the Spirit Seminar
 description: The Life in the Spirit Seminar app does not collect, store on our servers, or share any personal information.
-updated: 5 December 2026
+updated: 26 December 2026
 reviewed: true
 ---
 
@@ -15,10 +15,15 @@ Life in the Spirit Seminar saves the following only on your own phone or tablet,
 offline and remember where you are:
 
 - your seminar start date and which days you have marked complete
+- the reading you last opened
 - your bookmarks
+- any notes you write
 - your settings (theme, text size, reminder on/off and time)
 
-This information never leaves your device. Uninstalling Life in the Spirit Seminar deletes it.
+We never receive this information, and it is not sent to anyone else. If you have
+turned on your device's own backup (such as Google or iCloud backup), your
+device may include it in your private backup, which is managed by your device's
+provider. Uninstalling Life in the Spirit Seminar deletes the copy on your device.
 
 ## Reminders
 
@@ -63,4 +68,4 @@ new "Last updated" date.
 
 ## Contact
 
-Questions about this policy: **[hello@dezignam.com](mailto:hello@dezignam.com)**
+Questions about this policy: **[designam1@gmail.com](mailto:designam1@gmail.com)**
